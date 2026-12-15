@@ -6,20 +6,16 @@ any change must be made in this file, through a commit reviewed by the team.
  
 ## Project context
  
-INSA Lyon, 3TC, GNS3 Network Automation Project (Pierre Francois, Oana Iova).
+INSA Lyon, 3TC, GNS3 Network Automation Project
  
 - Lab built in GNS3 with Cisco routers, IPv6 addressing.
-- Initial topology: 2 autonomous systems of 7 routers each, linked by 2 inter-AS links.
-  - AS X runs RIPng, AS Y runs OSPFv3.
-  - iBGP between loopbacks inside each AS, eBGP on the physical inter-AS links.
 - The number of ASes is not fixed: everything must work for N ASes described in the intent file.
 - Project parts:
-  1. Manual configuration of the network in GNS3 (reference configs).
-  2. An intent file (JSON) describing the network.
-  3. A program that reads the intent file and generates one Cisco config file per router:
+  1. An intent file (JSON) describing the network.
+  2. A program that reads the intent file and generates one Cisco config file per router:
      addressing, IGP, iBGP/eBGP, BGP policies (customer / peer / provider, communities,
      local-pref), OSPF link costs.
-  4. Deployment of the generated configs into GNS3 (file copy bot; telnet as a bonus).
+  3. Deployment of the generated configs into GNS3 (file copy bot; telnet as a bonus).
  
 ## The role of the AI: tutor, not author
  
