@@ -45,13 +45,13 @@ Each Python task below means: write the function(s) in the given file, plus a sm
 - [x] First intent model (`intent_example.js`)
 - [x] Requirements specification, decisions and roadmap in `docs/`
 - [x] Settle decisions D10 to D13, D16, D17, D21, D22, D23 (2026-12-15)
-- [ ] Rename `agents.md` -> `AGENTS.md`, `claude.md` -> `CLAUDE.md` (the `@AGENTS.md` import and GitHub are case-sensitive)
-- [ ] Rename `intent_example.js` -> `intents/example.json` (it is JSON, not JavaScript)
-- [ ] Update the example intent so that each `loopback_pool` is inside its `links_pool` (D23)
-- [ ] Create the folders `src/generator/`, `src/deploy/`, `tests/`, `intents/`
-- [ ] Create `.gitignore` (Python, `output/` folder, GNS3 files)
-- [ ] Create `.claude/settings.json` (CLAUDE.md says it exists, but it is not in the repository)
-- [ ] Enable branch protection on `main` (pull request required) on GitHub
+- [x] Rename `agents.md` -> `AGENTS.md`, `claude.md` -> `CLAUDE.md` (the `@AGENTS.md` import and GitHub are case-sensitive)
+- [x] Rename `intent_example.js` -> `intents/example.json` (it is JSON, not JavaScript)
+- [x] Update the example intent so that each `loopback_pool` is inside its `links_pool` (D23)
+- [x] Create the folders `src/generator/`, `src/deploy/`, `tests/`, `intents/`
+- [x] Create `.gitignore` (Python, `output/` folder, GNS3 files)
+- [x] Create `.claude/settings.json` (CLAUDE.md says it exists, but it is not in the repository)
+- [x] Enable branch protection on `main` (pull request required) on GitHub
 - [ ] Settle the remaining decisions: D14, D15 (proposed), D18, D19, D20 (pending), ASN used in communities
 
 ## Stage 1 - Generator MVP (Python): from the intent to the .cfg files
